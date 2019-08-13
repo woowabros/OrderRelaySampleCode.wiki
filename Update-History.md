@@ -10,3 +10,8 @@
 
 **1.0.3.0**
  - PC접수에서 동적으로 할당된 Port를 사용하여 접속할 수 있도록 수정
+
+**1.2.0.0**
+ - TOnNewDeliveryFunc에 요청사항 필드 추가
+ - UpdateDeliveryStatus 함수 추가
+ - OnDisconnected Event이후에 정상적으로 접속이 종료되지 않아 InitializeService함수가 실패하던 버그 수정
