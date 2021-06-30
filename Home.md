@@ -16,7 +16,7 @@ https://www.woowahan.com/#/company/notice/16<BR>
 - 우아한형제들 공식 홈페이지 > 공지사항에 분기별 신규배달대행사 모집 공지사항이 업데이트됩니다. 
 - 일정에 맞춰 연동 신청서를 제출하시면, 해당 내용을 바탕으로 우아한형제들과 주문연동 계약을 진행가능 여부에 대한 기업검토를 진행합니다. 
 - 개발문서를 참고하시어 연동 개발을 진행하신 후 셀프 테스트까지 진행해주신 후, 셀프 테스트 통과해야합니다.  (연동신청서 작성 시 증빙 자료 제출은 필수입니다.)
- - 개발문서 : https://github.com/woowabros/OrderRelaySampleCode 
+  - 개발문서 : https://github.com/woowabros/OrderRelaySampleCode 
 - 제출하신 서류는 내부 기업 검토에만 사용되며 업체 선발 후 즉시 파기됩니다.
 
 ## **2. 기업검토**
